@@ -1,0 +1,3 @@
+No MONGODB_URI provided — starting in-memory MongoDB for development
+MongoDB connected
+Server running on port 5000
